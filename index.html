@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyView - Tecnologia de Drones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.8)),
+                url('./img/hero-drone.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f8fafc]">
+
+    <section class="hero-section min-h-screen text-white flex flex-col">
+        <header class=" bg-[#122032]/40 flex sticky top-0 z-50 justify-between items-center px-16 py-8">
+            <div class="text-2xl font-extrabold tracking-tight">SkyView</div>
+            <nav class="flex space-x-8 p-5 text-sm font-medium opacity-90">
+                <a href="#inicio">Início</a> <a href="#servicos">Serviços</a> <a href="#sobre">Sobre</a> <a
+                    href="#industrias">Indústrias</a>
+            </nav>
+            <a href="#contato"><button
+                    class="bg-sky-500 hover:bg-sky-600 px-6 py-2 rounded-lg font-bold text-sm">Contato</button>
+            </a>
+        </header>
+
+        <div id="inicio" class="flex-grow flex flex-col items-center justify-center text-center px-4 -mt-20">
+            <span class="text-sky-400 text-xs font-bold uppercase tracking-[0.3em] mb-4">Soluções Premium em
+                Drones</span>
+            <h1 class="text-6xl font-extrabold max-w-4xl leading-tight mb-6">Eleve sua perspectiva com Tecnologia de
+                Drones de Precisão</h1>
+            <p class="text-gray-300 max-w-2xl mb-10">Inteligência aérea líder de mercado para empresas que exigem
+                qualidade, segurança e insights estratégicos em tempo real.</p>
+            <div class="flex space-x-4">
+                <a href="#servicos"><button class="bg-sky-500 px-8 py-3 rounded-md font-bold">Explorar
+                        Serviços</button></a>
+                <a href="#contato"><button
+                        class="bg-transparent border border-white/30 px-8 py-3 rounded-md font-bold">Saiba
+                        Mais</button></a>
+            </div>
+
+            <div class="flex space-x-20 mt-20 border-t border-white/10 pt-10">
+                <div>
+                    <p class="text-3xl font-bold">2.400+</p>
+                    <p class="text-[10px] uppercase text-gray-400 font-bold">Missões</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold">98.7%</p>
+                    <p class="text-[10px] uppercase text-gray-400 font-bold">Satisfação</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold">14</p>
+                    <p class="text-[10px] uppercase text-gray-400 font-bold">Setores</p>
+                </div>
+            </div>
+            <img src="./img/seta.png" alt="seta" class="absolute bottom-3 p-1 w-10 h-10 object-cover">
+        </div>
+    </section>
+
+    <section class="py-24 max-w-6xl mx-auto px-6">
+        <div id="servicos" class="text-center mb-16">
+            <span class="text-sky-600 text-xs font-bold uppercase tracking-widest">O que fazemos</span>
+            <h2 class="text-4xl font-extrabold text-slate-900 mt-2">Serviços completos com Drones</h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 col-span-1">
+                <div
+                    class="text-sky-500 mb-4 bg-sky-50 w-10 h-10 flex items-center justify-center rounded-md text-xs font-bold">
+                    <img src="./img/camera.png" alt="fotografia">
+                </div>
+                <h3 class="font-bold text-lg mb-2">Fotografia & Filmagem Aérea</h3>
+                <p class="text-gray-500 text-xs leading-relaxed">Filmagens aéreas cinematográficas em 4K e imagens de
+                    alta resolução para marketing, eventos e documentação.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 col-span-1">
+                <div
+                    class="text-sky-500 mb-4 bg-sky-50 w-10 h-10 flex items-center justify-center rounded-md text-xs font-bold">
+                    <img src="./img/lupa.png" alt="inspeção">
+                </div>
+                <h3 class="font-bold text-lg mb-2">Inspeção Industrial</h3>
+                <p class="text-gray-500 text-xs leading-relaxed">Inspeções seguras e detalhadas de torres, dutos e
+                    infraestruturas sem andaimes caros ou paradas operacionais.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 col-span-1 leading-relaxed">
+                <div
+                    class="text-sky-500 mb-4 bg-sky-50 w-10 h-10 flex items-center justify-center rounded-md text-xs font-bold">
+                    <img src="./img/mapa.png" alt="mapeamento">
+                </div>
+                <h3 class="font-bold text-lg mb-2">Mapeamento & Topografia</h3>
+                <p class="text-gray-500 text-xs">Mapas ortomosaicos de precisão, modelos 3D e levantamentos topográficos
+                    com acurácia centimétrica.</p>
+            </div>
+            <div class="col-span-3 flex justify-center gap-6">
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 w-1/3">
+                    <div
+                        class="text-sky-500 mb-4 bg-sky-50 w-10 h-10 flex items-center justify-center rounded-md text-xs font-bold">
+                        <img src="./img/planta.png" alt="agricultura">
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Agricultura de Precisão</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed">Análise NDVI de culturas, monitoramento de
+                        irrigação e otimização de safra por meio de imagens multiespectrais.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 w-1/3">
+                    <div
+                        class="text-sky-500 mb-4 bg-sky-50 w-10 h-10 flex items-center justify-center rounded-md text-xs font-bold">
+                        <img src="./img/entrega.png" alt="entrega">
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Entrega por Drone</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed">Logística rápida de última milha para suprimentos
+                        médicos, encomendas e cargas urgentes em áreas remotas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div id="sobre" class="max-w-6xl mx-auto px-6 grid grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-sky-600 text-xs font-bold uppercase tracking-widest">Porque a SkyView</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 mt-2 leading-tight">Confiança de Equipes
+                    que não podem se dar ao luxo de adivinhar</h2>
+                <p class="text-gray-500 mt-6 leading-relaxed">Quando suas decisões dependem de dados aéreos, você
+                    precisa de um parceiro com disciplina operacional, profundidade tecnológica e compromisso inabalável
+                    com a precisão. É isso que entregamos - em cada voo, sempre.</p>
+            </div>
+            <div class="space-y-6">
+                <div class="flex items-start space-x-4 p-4 bg-slate-50 rounded-lg">
+                    <div class="bg-sky-100 p-1 rounded w-100"><img src="./img/drone.png" alt="drone"></div>
+                    <div>
+                        <h4 class="font-bold text-sm">Pilotos Especialistas</h4>
+                        <p class="text-[11px] text-gray-500">Operadores certificados ANAC com mais de 10.000 horas de
+                            voo combinadas e histórico impecável de segurança.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-slate-50 rounded-lg">
+                    <div class="bg-sky-100 p-1 rounded w-100"><img src="./img/tecnologia.png" alt="tecnologia"></div>
+                    <div>
+                        <h4 class="font-bold text-sm">Tecnologia de Ponta</h4>
+                        <p class="text-[11px] text-gray-500">Sensores LIDAR, térmicos e multiespectrais de última
+                            geração montados em aeronaves de nivel empresarial.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-slate-50 rounded-lg">
+                    <div class="bg-sky-100 p-1 rounded w-100"><img src="./img/verificado.png" alt="verificado"></div>
+                    <div>
+                        <h4 class="font-bold text-sm">Certificação de Segurança</h4>
+                        <p class="text-[11px] text-gray-500">Operações totalmente seguradas com checklists rigorosos de
+                            pré-voo e protocolos de avaliação de risco em tempo real.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-slate-50 rounded-lg">
+                    <div class="bg-sky-100 p-1 rounded w-100"><img src="./img/alvo.png" alt="alvo"></div>
+                    <div>
+                        <h4 class="font-bold text-sm">Precisão de Dados</h4>
+                        <p class="text-[11px] text-gray-500">Posicionamento de nível topográfico com fluxos RTK/PPK
+                            entregando precisão subcentimétrica.
+                        </p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-4 bg-slate-50 rounded-lg">
+                    <div class="bg-sky-100 p-1 rounded w-100"><img src="./img/configuracao.png" alt="configuracao">
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Soluções Personalizadas</h4>
+                        <p class="text-[11px] text-gray-500">Planejamento de missão e entregáveis sob medida, projetados
+                            para atender suas necessidades operacionais específicas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 max-w-7xl mx-auto px-6">
+        <div id="industrias" class="text-center mb-12">
+            <span class="text-sky-600 text-xs font-bold uppercase">Onde Atuamos</span>
+            <h2 class="text-3xl font-extrabold mt-2">Inteligência Aérea em Diversos Setores</h2>
+        </div>
+        <div class="grid grid-cols-5 gap-4 h-[400px]">
+            <div class="bg-cover bg-center rounded-xl relative overflow-hidden group"
+                style="background-image: url('./img/imobiliario.jpg')">
+                <div class="absolute inset-0 bg-black/40 flex items-end p-4"><span
+                        class="text-white font-bold text-sm">Imobiliário</span></div>
+            </div>
+            <div class="bg-cover bg-center rounded-xl relative overflow-hidden group"
+                style="background-image: url('./img/construcao.jpg')">
+                <div class="absolute inset-0 bg-black/40 flex items-end p-4"><span
+                        class="text-white font-bold text-sm">Construção</span></div>
+            </div>
+            <div class="bg-cover bg-center rounded-xl relative overflow-hidden group border-4 border-sky-500"
+                style="background-image: url('./img/agricultura.jpg')">
+                <div class="absolute inset-0 bg-black/20 flex items-end p-4"><span
+                        class="text-white font-bold text-sm text-[10px]">Agro</span></div>
+            </div>
+            <div class="bg-cover bg-center rounded-xl relative overflow-hidden group"
+                style="background-image: url('./img/energia.jpg')">
+                <div class="absolute inset-0 bg-black/40 flex items-end p-4"><span
+                        class="text-white font-bold text-sm">Energia</span></div>
+            </div>
+            <div class="bg-cover bg-center rounded-xl relative overflow-hidden group"
+                style="background-image: url('./img/infraestrutura.jpg')">
+                <div class="absolute inset-0 bg-black/40 flex items-end p-4"><span
+                        class="text-white font-bold text-sm">Infraestrutura</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0f172a] text-white pt-20 pb-10 px-16">
+        <div id="contato" class="text-center mb-20">
+            <h2 class="text-3xl font-bold mb-4">Seja nosso Parceiro</h2>
+            <div class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Seu e-mail profissional"
+                    class="bg-slate-800 border-none rounded-l-md px-4 py-3 flex-grow text-sm">
+
+                <button class="bg-sky-500 px-6 py-3 rounded-r-md font-bold text-sm italic">Enviar</button>
+            </div>
+        </div>
+        </div>
+        <div class="grid grid-cols-4 gap-10 text-[11px] opacity-70 border-t border-white/5 pt-10">
+            <div>
+                <h3 class="font-bold text-white mb-4 text-sm">SkyView</h3>
+                <p>Parceiro premium em tecnologia de drones, entregando inteligência aérea de precisão para empresas
+                    visionárias em todo o mundo.</p>
+            </div>
+            <div>
+                <h3 class="font-bold text-white mb-4 text-sm">Links</h3>
+                <ul class="space-y-2">
+                    <a href="#inicio">
+                        <li>Início</li>
+                    </a>
+                    <a href="#servicos">
+                        <li>Serviços</li>
+                    </a>
+                    <a href="#sobre">
+                        <li>Sobre</li>
+                    </a>
+                    <a href="#industrias">
+                        <li>Indústrias</li>
+                    </a>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-white mb-4 text-sm">Serviços</h3>
+                <ul class="space-y-2">
+                    <li>Fotografia Aérea</li>
+                    <li>Inspeção Industrial</li>
+                    <li>Mapeamento & Topografia</li>
+                    <li>Agricultura de Precisão</li>
+                    <li>Entrega por Drone</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-white mb-4 text-sm">Contato</h3>
+                <div class="flex items-center space-x-2"><img src="./img/telefone.png" class="w-4 h-4" alt="telefone">
+                    <p>(11) 4002-8922</p>
+                </div>
+                <div class="flex items-center space-x-2"><img src="./img/email.png" class="w-4 h-4" alt="email">
+                    <p>contato@skyview.com</p>
+                </div>
+                <div class="flex items-center space-x-2"><img src="./img/localizacao.png" class="w-4 h-4"
+                        alt="localizacao">
+                    <p>Av. Paulista, 1234-Conj. 400, São Paulo, SP 01310-100</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
